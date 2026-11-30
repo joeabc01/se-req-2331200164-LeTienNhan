@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-30T06:19:35.088Z",
+  "savedAt": "2026-11-30T06:20:13.746Z",
   "groups": [
     {
       "id": "584286e1-8299-4f1c-a7b3-ef03eb22e822",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "e2f9c446-e914-483d-85a5-46723937629d",
+      "title": "Order food from my phone",
+      "description": "As a Student, I want to order food on my phone while I walk from class, so that I do not wait in the cafeteria line.\nAcceptance criteria:\n- A student can pick items and place an order in the phone app.\n- The student gets an order number and an estimated pickup time.\n- The order appears on the kitchen screen after it is placed.",
+      "groupId": "c0a45ae6-8f94-4c3c-b597-2484bbe75927",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "\"We need to reduce the queue.\" The current wait is 20 minutes but no target is given, and it is unclear how pickup works (pickup time window, what happens if a student is late or never comes).",
     "ambiguity2": "\"Mark an item as Sold Out instantly.\" \"Instantly\" is not measured (1 second or 1 minute?). It does not say who can mark items (chef only or any staff), what happens to orders already placed, or how students are told.",
