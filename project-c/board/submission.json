@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-30T06:17:37.545Z",
+  "savedAt": "2026-11-30T06:18:05.285Z",
   "groups": [
     {
       "id": "584286e1-8299-4f1c-a7b3-ef03eb22e822",
@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "\"We need to reduce the queue.\" The current wait is 20 minutes but no target is given, and it is unclear how pickup works (pickup time window, what happens if a student is late or never comes).",
-    "ambiguity2": "",
+    "ambiguity2": "\"Mark an item as Sold Out instantly.\" \"Instantly\" is not measured (1 second or 1 minute?). It does not say who can mark items (chef only or any staff), what happens to orders already placed, or how students are told.",
     "conflictSolution": "",
     "nfr1": "",
     "nfr2": "",
