@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-30T06:13:45.050Z",
+  "savedAt": "2026-11-30T06:14:09.643Z",
   "groups": [
     {
       "id": "2b1ab2f5-b370-4f87-94a9-13ca1270fa3e",
@@ -22,6 +22,16 @@
       "id": "4658a4fc-914b-464f-9393-4d06e771c8a6",
       "title": "Create an account with a .edu email",
       "description": "As a Student, I want to create an account with my .edu email, so that the marketplace stays limited to campus members.\nAcceptance criteria:\n- Registration with a non-.edu email is rejected with an error message.\n- A confirmation link is sent to the .edu email.\n- The account becomes active only after the link is clicked.",
+      "groupId": "3479c4d7-0585-4638-a637-262ed47c11ce",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "21ecb04e-1ef3-40df-b57b-24d826837da2",
+      "title": "List a textbook by scanning its barcode",
+      "description": "As a Student, I want to scan a textbook barcode with my phone camera, so that the ISBN and title are filled in without typing.\nAcceptance criteria:\n- Scanning a valid barcode fills in the ISBN and title.\n- If the barcode is not recognized, the student can enter the details by hand.\n- The listing form shows the filled-in data within 5 seconds of scanning.",
       "groupId": "3479c4d7-0585-4638-a637-262ed47c11ce",
       "status": "todo",
       "type": "User Story",
