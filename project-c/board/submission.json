@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-30T06:20:13.746Z",
+  "savedAt": "2026-11-30T06:21:06.279Z",
   "groups": [
     {
       "id": "584286e1-8299-4f1c-a7b3-ef03eb22e822",
@@ -22,6 +22,26 @@
       "id": "e2f9c446-e914-483d-85a5-46723937629d",
       "title": "Order food from my phone",
       "description": "As a Student, I want to order food on my phone while I walk from class, so that I do not wait in the cafeteria line.\nAcceptance criteria:\n- A student can pick items and place an order in the phone app.\n- The student gets an order number and an estimated pickup time.\n- The order appears on the kitchen screen after it is placed.",
+      "groupId": "c0a45ae6-8f94-4c3c-b597-2484bbe75927",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "0ded95b3-4f83-4009-a386-111529ec57dd",
+      "title": "Filter the menu by allergens",
+      "description": "As a Student with a food allergy, I want to filter the menu by allergens, so that I never see items I cannot eat.\nAcceptance criteria:\n- Checking \"No Peanuts\" hides every item that contains peanuts.\n- Unchecking the filter shows all items again.\n- Each item's allergens come from its ingredient data.",
+      "groupId": "c0a45ae6-8f94-4c3c-b597-2484bbe75927",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "b14e4d19-c636-4436-97ef-40f1116fa30f",
+      "title": "See sold out items right away",
+      "description": "As a Student, I want sold out items to be clearly marked, so that I do not order food that is gone.\nAcceptance criteria:\n- An item marked Sold Out cannot be added to an order.\n- The Sold Out label shows in the student app within 5 seconds.\n- A student who already has the item in the cart is told it is unavailable.",
       "groupId": "c0a45ae6-8f94-4c3c-b597-2484bbe75927",
       "status": "todo",
       "type": "User Story",
