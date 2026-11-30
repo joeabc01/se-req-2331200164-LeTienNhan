@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-30T05:55:19.199Z",
+  "savedAt": "2026-11-30T05:56:42.228Z",
   "groups": [
     {
       "id": "4a193c9b-b9da-43e5-b72d-e8569ee9ec17",
@@ -21,7 +21,7 @@
   "analysis": {
     "ambiguity1": "The Head of Advising says the system must \"stop them from even asking\". It is unclear what \"stop\" means: a hard block on enrolling, a warning, or showing prerequisite status in advance. There is also no measurable goal (for example, how much advising email should drop), and it clashes with the same person's request for a manual override.",
     "ambiguity2": "Freshmen want a warning for a class that \"starts at 8:00 AM\". It is unclear whether this applies only to exactly 8:00 or to any early class, what the warning looks like (pop-up, color, or block), and whether students can turn it off or choose their own time.",
-    "conflictSolution": "",
+    "conflictSolution": "The Registrar says a full class must not be added to a roadmap, but the Advising Head wants students to plan four years ahead when seat availability is unknown. Solution: use two modes. In planning mode (future terms) students may add any class marked \"availability not confirmed\", because seat data does not exist yet. In registration mode (current or next term) the system checks the live database and blocks full classes, offering alternatives or a waitlist. When seat data for a future term appears, the system re-checks the roadmap and notifies the student if a class is full.",
     "nfr1": "",
     "nfr2": "",
     "nfr3": ""
