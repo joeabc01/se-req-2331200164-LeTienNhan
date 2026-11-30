@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-30T06:15:41.149Z",
+  "savedAt": "2026-11-30T06:16:11.800Z",
   "groups": [
     {
       "id": "2b1ab2f5-b370-4f87-94a9-13ca1270fa3e",
@@ -65,6 +65,36 @@
       "groupId": "3479c4d7-0585-4638-a637-262ed47c11ce",
       "status": "todo",
       "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "44f3d58e-7d07-4d78-b21d-f5cd8d01cc1e",
+      "title": "NFR Epic 1: Security: Only verified .edu accounts can log in, and personal data an",
+      "description": "Security: Only verified .edu accounts can log in, and personal data and chat messages are protected.",
+      "groupId": "3479c4d7-0585-4638-a637-262ed47c11ce",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "80b1a880-774d-436b-8ff0-86f6be7c1615",
+      "title": "NFR Epic 2: Safety: Every physical meetup uses an approved Safe Exchange Zone, sel",
+      "description": "Safety: Every physical meetup uses an approved Safe Exchange Zone, selected before chat starts.",
+      "groupId": "3479c4d7-0585-4638-a637-262ed47c11ce",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "b816006b-db44-4971-8550-e8f1ac997de4",
+      "title": "NFR Epic 3: Usability: A seller can list a textbook by scanning its barcode in und",
+      "description": "Usability: A seller can list a textbook by scanning its barcode in under 30 seconds, with ISBN and title filled in automatically.",
+      "groupId": "3479c4d7-0585-4638-a637-262ed47c11ce",
+      "status": "todo",
+      "type": "Epic",
       "priority": "Medium",
       "owner": ""
     }
