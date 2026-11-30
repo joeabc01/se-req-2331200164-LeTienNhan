@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-30T06:14:39.717Z",
+  "savedAt": "2026-11-30T06:15:13.118Z",
   "groups": [
     {
       "id": "2b1ab2f5-b370-4f87-94a9-13ca1270fa3e",
@@ -42,6 +42,16 @@
       "id": "378d0478-0f52-4795-add5-eb4ca7c0e96c",
       "title": "Sell an item by auction",
       "description": "As a Student, I want to sell an item by auction, so that I can get the best price from interested buyers.\nAcceptance criteria:\n- The seller sets a starting price and an end date when listing.\n- A new bid must be higher than the current highest bid.\n- When the auction ends, the highest bidder is shown as the winner.",
+      "groupId": "3479c4d7-0585-4638-a637-262ed47c11ce",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "0db27dcc-3374-49b2-beb2-89b1820cafb4",
+      "title": "Choose a Safe Exchange Zone before chatting",
+      "description": "As a Student, I want to choose a Safe Exchange Zone for a meetup, so that I can trade in a safe place.\nAcceptance criteria:\n- The app lists approved zones such as the library lobby.\n- Chat for a trade stays locked until a zone is selected.\n- The chosen zone is shown to both users in the chat.",
       "groupId": "3479c4d7-0585-4638-a637-262ed47c11ce",
       "status": "todo",
       "type": "User Story",
