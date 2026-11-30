@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-30T06:05:24.000Z",
+  "savedAt": "2026-11-30T06:07:16.294Z",
   "groups": [
     {
       "id": "4a193c9b-b9da-43e5-b72d-e8569ee9ec17",
@@ -42,6 +42,16 @@
       "id": "6c44f5b6-dea3-455e-a92e-bd907629bd78",
       "title": "Warn about early morning classes",
       "description": "As a Student, I want a warning when I pick a class that starts at or before 8:00 AM, so that I can avoid oversleeping.\nAcceptance criteria:\n- Adding a class that starts at or before 8:00 AM shows a warning message.\n- The student can dismiss the warning and keep the class.\n- Classes after 8:00 AM show no warning.",
+      "groupId": "4d80c92f-83af-40f6-89f3-71eaddc87d1c",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "43f1c3fa-ffd8-45b9-a8f8-ae2e5121aff1",
+      "title": "Override a prerequisite with an audit log",
+      "description": "As an Administrator, I want to override a prerequisite for a student with special permission, so that the student can enroll while the decision stays traceable.\nAcceptance criteria:\n- Only users with the Administrator role can use the override.\n- An override requires a written reason.\n- Every override is saved in a log with administrator, student, course, date and reason.",
       "groupId": "4d80c92f-83af-40f6-89f3-71eaddc87d1c",
       "status": "todo",
       "type": "User Story",
