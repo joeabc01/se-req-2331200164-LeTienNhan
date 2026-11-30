@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-30T06:21:26.629Z",
+  "savedAt": "2026-11-30T06:21:49.095Z",
   "groups": [
     {
       "id": "584286e1-8299-4f1c-a7b3-ef03eb22e822",
@@ -52,6 +52,16 @@
       "id": "901b260d-b53b-405d-8907-8b2266dff422",
       "title": "Mark an item as Sold Out",
       "description": "As a Staff member (Chef), I want to mark an item as Sold Out with one tap, so that students stop ordering it.\nAcceptance criteria:\n- Only staff accounts can mark an item as Sold Out.\n- The change takes effect for students within 5 seconds.\n- Staff can mark the item as available again.",
+      "groupId": "c0a45ae6-8f94-4c3c-b597-2484bbe75927",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "2d1c1b01-b59f-42f8-b3ea-7a736ab78f02",
+      "title": "Get a daily special notification",
+      "description": "As a Student, I want a notification at 11:30 AM about the daily special, so that I can decide on lunch and use the discount.\nAcceptance criteria:\n- A push notification is sent at 11:30 AM on school days.\n- Students can turn notifications off in settings.\n- The notification shows the special and its discount.",
       "groupId": "c0a45ae6-8f94-4c3c-b597-2484bbe75927",
       "status": "todo",
       "type": "User Story",
