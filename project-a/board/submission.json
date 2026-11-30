@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-30T05:58:02.121Z",
+  "savedAt": "2026-11-30T06:02:42.440Z",
   "groups": [
     {
       "id": "4a193c9b-b9da-43e5-b72d-e8569ee9ec17",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "940cad18-da94-43a1-9177-40c933fd9f82",
+      "title": "View prerequisite status for a course",
+      "description": "As a Student, I want to see whether I meet the prerequisites for a course, so that I do not need to email advising to ask.\nAcceptance criteria:\n- Selecting a course shows \"Eligible\" or \"Not eligible\".\n- If not eligible, the missing prerequisite is listed.\n- The result appears within 3 seconds.",
+      "groupId": "4d80c92f-83af-40f6-89f3-71eaddc87d1c",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "The Head of Advising says the system must \"stop them from even asking\". It is unclear what \"stop\" means: a hard block on enrolling, a warning, or showing prerequisite status in advance. There is also no measurable goal (for example, how much advising email should drop), and it clashes with the same person's request for a manual override.",
     "ambiguity2": "Freshmen want a warning for a class that \"starts at 8:00 AM\". It is unclear whether this applies only to exactly 8:00 or to any early class, what the warning looks like (pop-up, color, or block), and whether students can turn it off or choose their own time.",
