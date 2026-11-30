@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-30T06:10:40.106Z",
+  "groups": [
+    {
+      "id": "2b1ab2f5-b370-4f87-94a9-13ca1270fa3e",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "3479c4d7-0585-4638-a637-262ed47c11ce",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "1c0ccdb3-604f-44d9-8af3-4b5d1f74fa7f",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "\"Only people with a valid .edu email address can create an account.\" It is unclear what \"valid\" means: whether the address must be verified by a confirmation link or only checked for format, whether any .edu domain is allowed or only this university's, and what happens to alumni whose email expires.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
