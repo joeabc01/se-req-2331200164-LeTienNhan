@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-30T06:07:43.809Z",
+  "savedAt": "2026-11-30T06:09:11.706Z",
   "groups": [
     {
       "id": "4a193c9b-b9da-43e5-b72d-e8569ee9ec17",
@@ -65,6 +65,36 @@
       "groupId": "4d80c92f-83af-40f6-89f3-71eaddc87d1c",
       "status": "todo",
       "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "f7453efe-2ab3-4dbb-a523-9c1c947acd8f",
+      "title": "NFR Epic 1: Security and Privacy: A student can only see their own schedule (role-",
+      "description": "Security and Privacy: A student can only see their own schedule (role-based access), and every advisor override of a prerequisite is logged with who, when, which student and reason.",
+      "groupId": "4d80c92f-83af-40f6-89f3-71eaddc87d1c",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "da0c3ee9-dc01-4ce0-97bc-de046692219c",
+      "title": "NFR Epic 2: Performance: Seat availability comes from the live registrar database ",
+      "description": "Performance: Seat availability comes from the live registrar database and is shown within 3 seconds.",
+      "groupId": "4d80c92f-83af-40f6-89f3-71eaddc87d1c",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "888d06d1-35f7-4828-ae0b-1bafbbfeeed0",
+      "title": "NFR Epic 3: Usability: Freshmen can build a roadmap by drag and drop on a calendar",
+      "description": "Usability: Freshmen can build a roadmap by drag and drop on a calendar without training, with clear early-class warnings.",
+      "groupId": "4d80c92f-83af-40f6-89f3-71eaddc87d1c",
+      "status": "todo",
+      "type": "Epic",
       "priority": "Medium",
       "owner": ""
     }
