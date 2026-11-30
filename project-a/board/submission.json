@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-30T05:54:31.622Z",
+  "groups": [
+    {
+      "id": "4a193c9b-b9da-43e5-b72d-e8569ee9ec17",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "4d80c92f-83af-40f6-89f3-71eaddc87d1c",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "abe99aeb-524a-40b2-ba67-f36baf711553",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "The Head of Advising says the system must \"stop them from even asking\". It is unclear what \"stop\" means: a hard block on enrolling, a warning, or showing prerequisite status in advance. There is also no measurable goal (for example, how much advising email should drop), and it clashes with the same person's request for a manual override.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
