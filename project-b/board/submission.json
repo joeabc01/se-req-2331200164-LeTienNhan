@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-30T06:12:33.246Z",
+  "savedAt": "2026-11-30T06:13:45.050Z",
   "groups": [
     {
       "id": "2b1ab2f5-b370-4f87-94a9-13ca1270fa3e",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "4658a4fc-914b-464f-9393-4d06e771c8a6",
+      "title": "Create an account with a .edu email",
+      "description": "As a Student, I want to create an account with my .edu email, so that the marketplace stays limited to campus members.\nAcceptance criteria:\n- Registration with a non-.edu email is rejected with an error message.\n- A confirmation link is sent to the .edu email.\n- The account becomes active only after the link is clicked.",
+      "groupId": "3479c4d7-0585-4638-a637-262ed47c11ce",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "\"Only people with a valid .edu email address can create an account.\" It is unclear what \"valid\" means: whether the address must be verified by a confirmation link or only checked for format, whether any .edu domain is allowed or only this university's, and what happens to alumni whose email expires.",
     "ambiguity2": "\"I want to be able to auction items, not just set a fixed price.\" No rules are given: auction length, minimum bid and bid steps, how a winner is chosen, and what happens if the winner does not show up. It is also unclear how an auction works when the app cannot process payments.",
